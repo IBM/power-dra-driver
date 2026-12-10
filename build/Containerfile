@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/ubi:9.9-1796806372 as builder
+FROM registry.access.redhat.com/ubi9/ubi:9.9-1796882340 as builder
 USER root
 WORKDIR /workspace
 
